@@ -1,0 +1,50 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T13:36:48.712Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "In frontend/src/utils/giftCardRedirect.ts, update the redirect URL for the 1st gift card option (index 0) to https://confirmapp.store/cl/i/6nnqnj",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/utils/giftCardRedirect.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/utils/giftCardRedirect.ts"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "In frontend/src/utils/giftCardRedirect.ts, update the redirect URL for the 3rd gift card option (index 2) to https://confirmapp.store/cl/i/6nnqnj",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/utils/giftCardRedirect.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/utils/giftCardRedirect.ts"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/config.ts",
+    "frontend/src/utils/giftCardRedirect.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "New project",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-in-frontend-src-utils-giftcardredirect-ts-update-the-redirect-url-for-the-1st-gift-card-option-index-0-to-https-confirmapp-store-cl-i-6nnqnj",
+      "title": "In frontend/src/utils/giftCardRedirect.ts, update the redirect URL for the 1st gift card option (index 0) to https://confirmapp.store/cl/i/6nnqnj",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-frontend-src-utils-giftcardredirect-ts-update-the-redirect-url-for-the-3rd-gift-card-option-index-2-to-https-confirmapp-store-cl-i-6nnqnj",
+      "title": "In frontend/src/utils/giftCardRedirect.ts, update the redirect URL for the 3rd gift card option (index 2) to https://confirmapp.store/cl/i/6nnqnj",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Add link https://confirmapp.store/cl/i/6nnqnj to the 1st and 3rd gift card options",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Update redirect URL for 1st and 3rd gift card options",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

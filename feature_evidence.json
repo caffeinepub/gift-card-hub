@@ -1,0 +1,43 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-in-frontend-src-utils-giftcardredirect-ts-update-the-redirect-url-for-the-1st-gift-card-option-index-0-to-https-confirmapp-store-cl-i-6nnqnj",
+      "featureTitle": "In frontend/src/utils/giftCardRedirect.ts, update the redirect URL for the 1st gift card option (index 0) to https://confirmapp.store/cl/i/6nnqnj",
+      "files": [
+        "frontend/src/utils/giftCardRedirect.ts"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-in-frontend-src-utils-giftcardredirect-ts-update-the-redirect-url-for-the-3rd-gift-card-option-index-2-to-https-confirmapp-store-cl-i-6nnqnj",
+      "featureTitle": "In frontend/src/utils/giftCardRedirect.ts, update the redirect URL for the 3rd gift card option (index 2) to https://confirmapp.store/cl/i/6nnqnj",
+      "files": [
+        "frontend/src/utils/giftCardRedirect.ts"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

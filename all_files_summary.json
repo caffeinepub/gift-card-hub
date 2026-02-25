@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point with no implemented methods.",
+  "feature_evidence.json": "Feature evidence report documenting two requirements to update redirect URLs for the 1st and 3rd gift card options in giftCardRedirect.ts to https://confirmapp.store/cl/i/6nnqnj.",
+  "frontend-file-summaries.txt": "JSON file containing one-line summaries of each frontend source file, describing their roles in the gift card hub application.",
+  "frontend/index.html": "Root HTML file for the React app titled 'Gift Card Hub' that mounts the app into a div with id 'root'.",
+  "frontend/src/App.tsx": "Main app component that renders the gift card selection UI, manages selected card state, and redirects users to external URLs based on the chosen card ID.",
+  "frontend/src/components/AmountDialog.tsx": "Modal dialog that displays selectable gift card amounts ($100–$1000) and triggers a redirect using the card's ID when any amount is clicked.",
+  "frontend/src/components/Footer.tsx": "Footer component showing a copyright notice and a link to caffeine.ai with dark-themed styling.",
+  "frontend/src/components/GiftCardGrid.tsx": "Responsive grid layout component that renders a list of GiftCardItem components from a provided cards array.",
+  "frontend/src/components/GiftCardItem.tsx": "Card component displaying a gift card image and name with hover animations, shimmer effects, and orange accent highlights.",
+  "frontend/src/components/Header.tsx": "Sticky header component displaying a 'Premium Gift Cards' title with an orange-accented gift icon.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor based on the current Internet Identity, handling both authenticated and anonymous states.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Custom hook and context provider for managing Internet Identity authentication, exposing login/logout functions and identity state.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file indicating no backend queries are needed for this static, client-side-only application.",
+  "frontend/src/index.css": "Global CSS file that imports Tailwind directives and defines OKLCH-based CSS custom properties for light and dark themes, including color tokens for backgrounds, accents, sidebar, and charts, plus custom utility animations.",
+  "frontend/src/main.tsx": "React app entry point that mounts the root component wrapped with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/src/utils/giftCardRedirect.ts": "Utility that maps gift card IDs (cashapp, paypal, amazon, google-play) to their respective redirect URLs, with CashApp and PayPal pointing to confirmapp.store and Amazon/Google Play pointing to appverification.space.",
+  "frontend/src/utils/urlParams.ts": "Utility functions for reading, storing, and clearing URL parameters from both query strings and hash-based routes, with sessionStorage persistence support.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration that maps OKLCH CSS variables to semantic color tokens, extends border radius and box shadow, defines keyframe animations, and registers typography, container-queries, and animate plugins.",
+  "project_state.json": "Project state metadata tracking existing features and pending requests, specifically recording that the redirect URLs for the 1st (CashApp) and 3rd (PayPal) gift card options have been updated to https://confirmapp.store/cl/i/6nnqnj."
+}

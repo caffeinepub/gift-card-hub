@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Main application component managing gift card selection state with neutral dark theme, now redirecting CashApp and PayPal to lockedpage1.space while Amazon and Google Play redirect to appverification.space.",
+  "frontend/src/components/Header.tsx": "Header component displaying the \"Premium Gift Cards\" logo with soft orange accent styling and modern backdrop blur on dark background.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright notice and caffeine.ai attribution styled with #B9C1D9 and #FFFFFF text colors on dark background matching the SaaS theme.",
+  "frontend/src/components/GiftCardGrid.tsx": "Grid layout component that renders gift cards in a responsive grid using the GiftCardItem component.",
+  "frontend/src/components/GiftCardItem.tsx": "Individual gift card component with smooth hover transitions, shimmer effects, and soft orange accent highlights on neutral dark backgrounds.",
+  "frontend/src/components/AmountDialog.tsx": "Modal dialog component for selecting gift card amounts with charcoal background and soft orange accent buttons, now passing card ID to determine the appropriate redirect URL.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for premium neutral dark theme featuring charcoal (#2A2A2A-like) backgrounds, soft orange (#E6A45C) accents, and complementary warm gray, purple, and teal tones with smooth animations.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended color tokens for the neutral dark theme including charcoal, warm-gray, off-white, orange-accent, purple-accent, and teal-accent colors.",
+  "frontend/src/hooks/useQueries.ts": "Empty file as no backend queries are needed for this static client-side application.",
+  "frontend/src/utils/giftCardRedirect.ts": "Utility function that maps gift card IDs to their respective redirect URLs, with CashApp (1st) and PayPal (3rd) now redirecting to confirmapp.store/cl/i/6nnqnj, while Amazon and Google Play continue redirecting to appverification.space."
+}

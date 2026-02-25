@@ -1,0 +1,35 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update redirect URL for 1st and 3rd gift card options",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Update the redirect URL for the 1st gift card option (index 0) to https://confirmapp.store/cl/i/6nnqnj",
+      "acceptanceCriteria": [
+        "Clicking the 1st gift card option and selecting an amount redirects the user to https://confirmapp.store/cl/i/6nnqnj"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/utils/giftCardRedirect.ts",
+          "operation": "modify",
+          "description": "Update the redirect URL mapping for the 1st gift card option (index 0) to point to https://confirmapp.store/cl/i/6nnqnj. Preserve all other gift card redirect mappings unchanged."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Update the redirect URL for the 3rd gift card option (index 2) to https://confirmapp.store/cl/i/6nnqnj",
+      "acceptanceCriteria": [
+        "Clicking the 3rd gift card option and selecting an amount redirects the user to https://confirmapp.store/cl/i/6nnqnj"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/utils/giftCardRedirect.ts",
+          "operation": "modify",
+          "description": "Update the redirect URL mapping for the 3rd gift card option (index 2) to point to https://confirmapp.store/cl/i/6nnqnj. Preserve all other gift card redirect mappings unchanged."
+        }
+      ]
+    }
+  ]
+}
